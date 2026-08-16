@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurum Health — Where Science Meets Care</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== PRELOADER ===== -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-spinner">
+      <span></span><span></span><span></span>
+    </div>
+    <p>Loading...</p>
+  </div>
+
+  <!-- ===== SCROLL PROGRESS ===== -->
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button class="back-to-top" id="backToTop">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container">
+      <div class="logo">
+        <span class="logo-icon">◆</span>
+        <span>Aurum</span><span class="logo-light">Health</span>
+      </div>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#expertise">Expertise</a></li>
+          <li><a href="#milestones">Milestones</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contact" class="btn-nav">Connect</a></li>
+          <li><button class="theme-toggle" id="themeToggle"><i class="fas fa-moon"></i></button></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div id="particles-js" class="particles-container"></div>
+    <div class="container hero-container">
+      <div class="hero-content">
+        <div class="hero-tagline">
+          <span class="line"></span>
+          <span class="tag-text">Pioneering Tomorrow's Medicine</span>
+        </div>
+        <h1>
+          Where Science<br />
+          <span class="highlight">Meets Compassion</span>
+        </h1>
+        <p>
+          We are a new‑century healthcare company, dedicated to transforming
+          lives through innovative therapies and a patient‑first approach,
+          reaching over 40 countries worldwide.
+        </p>
+        <div class="hero-actions">
+          <a href="#expertise" class="btn-primary">
+            Discover Our Work <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="#about" class="btn-ghost">
+            <i class="fas fa-play-circle"></i> Our Story
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number" data-target="40">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Countries</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-target="500">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Professionals</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-target="2007">2007</span>
+            <span class="stat-label">Founded</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card">
+          <div class="hero-card-icon">
+            <i class="fas fa-dna"></i>
+          </div>
+          <div class="hero-card-content">
+            <h4>Innovation at Heart</h4>
+            <p>Advanced therapies for chronic disease management</p>
+          </div>
+          <div class="hero-card-glow"></div>
+        </div>
+        <div class="hero-orb"></div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-label">
+          <span class="section-tag">About Us</span>
+          <h2>Building a Healthier<br />World, Together</h2>
+          <p>
+            Founded in 2007 with a vision to bring transformation in healthcare,
+            Aurum Health has grown into one of India's most respected pharmaceutical
+            companies, valued at over half a billion USD.
+          </p>
+          <div class="about-features">
+            <div class="feature">
+              <i class="fas fa-check-circle"></i>
+              <span>40+ Countries Presence</span>
+            </div>
+            <div class="feature">
+              <i class="fas fa-check-circle"></i>
+              <span>500+ Dedicated Professionals</span>
+            </div>
+            <div class="feature">
+              <i class="fas fa-check-circle"></i>
+              <span>8 Therapeutic Divisions</span>
+            </div>
+            <div class="feature">
+              <i class="fas fa-check-circle"></i>
+              <span>Patient-First Approach</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-skills">
+          <h3>Our Core Strengths</h3>
+          <div class="skill-item">
+            <span class="skill-label">Research &amp; Development</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-label">Global Reach</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-label">Patient Care</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-label">Innovation</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERTISE ===== -->
+  <section class="expertise" id="expertise">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Divisions</span>
+        <h2>Areas of <span class="highlight">Expertise</span></h2>
+        <p>Specialised therapeutic solutions designed for complex health challenges.</p>
+      </div>
+      <div class="expertise-grid">
+        <div class="expertise-card" data-tilt>
+          <div class="card-icon"><i class="fas fa-kidneys"></i></div>
+          <h3>Nephroscience</h3>
+          <p>Early-stage CKD management and innovative renal therapies.</p>
+          <div class="card-hover-line"></div>
+        </div>
+        <div class="expertise-card" data-tilt>
+          <div class="card-icon"><i class="fas fa-heartbeat"></i></div>
+          <h3>Cardio Metabolic</h3>
+          <p>Hypertension, diabetes, and comprehensive metabolic care.</p>
+          <div class="card-hover-line"></div>
+        </div>
+        <div class="expertise-card" data-tilt>
+          <div class="card-icon"><i class="fas fa-brain"></i></div>
+          <h3>Neuroscience</h3>
+          <p>Epilepsy, Parkinson's, Alzheimer's, and cognitive health.</p>
+          <div class="card-hover-line"></div>
+        </div>
+        <div class="expertise-card" data-tilt>
+          <div class="card-icon"><i class="fas fa-lungs"></i></div>
+          <h3>Respiratory</h3>
+          <p>Asthma, COPD, and advanced pulmonary therapies.</p>
+          <div class="card-hover-line"></div>
+        </div>
+        <div class="expertise-card" data-tilt>
+          <div class="card-icon"><i class="fas fa-stomach"></i></div>
+          <h3>Gastroenterology</h3>
+          <p>Liver, gastric, and comprehensive digestive health.</p>
+          <div class="card-hover-line"></div>
+        </div>
+        <div class="expertise-card" data-tilt>
+          <div class="card-icon"><i class="fas fa-bolt"></i></div>
+          <h3>Critical Care</h3>
+          <p>High-quality anti-infectives for ICUs and trauma centres.</p>
+          <div class="card-hover-line"></div>
+        </div>
+        <div class="expertise-card" data-tilt>
+          <div class="card-icon"><i class="fas fa-female"></i></div>
+          <h3>Gynaecology</h3>
+          <p>Reproductive health and compassionate motherhood care.</p>
+          <div class="card-hover-line"></div>
+        </div>
+        <div class="expertise-card" data-tilt>
+          <div class="card-icon"><i class="fas fa-bladder"></i></div>
+          <h3>Urology</h3>
+          <p>Complete solutions for all urological conditions.</p>
+          <div class="card-hover-line"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MILESTONES / TIMELINE ===== -->
+  <section class="milestones" id="milestones">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Journey</span>
+        <h2>Key <span class="highlight">Milestones</span></h2>
+        <p>Marking our progress in transforming healthcare.</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2007</span>
+            <h4>Foundation</h4>
+            <p>Aurum Health was established in Ahmedabad with a vision to bring transformation in healthcare.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2012</span>
+            <h4>Global Expansion</h4>
+            <p>Entered international markets, reaching 20+ countries within the first five years.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2018</span>
+            <h4>Half‑Billion Valuation</h4>
+            <p>Reached a valuation of over half a billion USD, cementing our position as a top pharma player.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2024</span>
+            <h4>40+ Countries</h4>
+            <p>Expanded our footprint to over 40 countries, serving millions of patients worldwide.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Testimonials</span>
+        <h2>What Our <span class="highlight">Partners Say</span></h2>
+        <p>Real stories from healthcare professionals and patients.</p>
+      </div>
+      <div class="testimonial-slider">
+        <div class="testimonial-track" id="testimonialTrack">
+          <!-- dynamically inserted -->
+        </div>
+        <div class="testimonial-dots" id="testimonialDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BLOG / NEWS ===== -->
+  <section class="blog" id="blog">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Latest News</span>
+        <h2>Insights &amp; <span class="highlight">Updates</span></h2>
+        <p>Stay informed about our latest developments and innovations.</p>
+      </div>
+      <div class="blog-grid">
+        <article class="blog-card">
+          <div class="blog-img"><i class="fas fa-flask"></i></div>
+          <div class="blog-body">
+            <span class="blog-date">May 12, 2026</span>
+            <h3>Breakthrough in CKD Treatment</h3>
+            <p>Phase III trial results show 90% efficacy in early‑stage chronic kidney disease.</p>
+            <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="blog-card">
+          <div class="blog-img"><i class="fas fa-hand-holding-heart"></i></div>
+          <div class="blog-body">
+            <span class="blog-date">April 28, 2026</span>
+            <h3>CSR: Free Health Camps</h3>
+            <p>Organised 20+ camps reaching over 5,000 individuals with essential screenings.</p>
+            <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="blog-card">
+          <div class="blog-img"><i class="fas fa-globe-asia"></i></div>
+          <div class="blog-body">
+            <span class="blog-date">April 10, 2026</span>
+            <h3>Expanding to South‑East Asia</h3>
+            <p>New partnerships established in Vietnam, Thailand, and Indonesia.</p>
+            <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">FAQ</span>
+        <h2>Frequently Asked <span class="highlight">Questions</span></h2>
+        <p>Everything you need to know about us.</p>
+      </div>
+      <div class="faq-grid">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What therapeutic areas do you cover?</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>We specialise in Nephrology, Cardio Metabolic, Neuroscience, Respiratory, Gastroenterology, Critical Care, Gynaecology, and Urology.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How many countries do you operate in?</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Currently, we have a presence in over 40 countries across the globe, with a strong focus on emerging markets.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What is your CSR focus?</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Our CSR initiatives include public awareness on Chronic Kidney Diseases, medical support for the underprivileged, and nurturing future medical professionals.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How can I partner with you?</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>You can reach out via our contact form or email us at info@aurumhealth.com. Our team will get back to you within 24 hours.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-wrapper">
+        <div class="contact-text">
+          <span class="section-tag">Get In Touch</span>
+          <h2>Let's Start a <span class="highlight">Conversation</span></h2>
+          <p>
+            Have a question, collaboration idea, or just want to learn more
+            about our work? We'd love to hear from you.
+          </p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <strong>Address</strong>
+                <span>207-208, Iscon Elegance, S.G. Highway, Ahmedabad</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone-alt"></i>
+              <div>
+                <strong>Phone</strong>
+                <span>+91-79-3046-1001</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <strong>Email</strong>
+                <span>info@aurumhealth.com</span>
+              </div>
+            </div>
+          </div>
+          <div class="contact-social">
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Email Address" required />
+          </div>
+          <input type="text" placeholder="Subject" />
+          <textarea rows="4" placeholder="Your Message" required></textarea>
+          <div class="form-error" id="formError"></div>
+          <button type="submit" class="btn-primary">
+            Send Message <i class="fas fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <span class="logo-icon">◆</span>
+            <span>Aurum</span><span class="logo-light">Health</span>
+          </div>
+          <p>Transforming healthcare through innovation, integrity, and a patient‑first approach.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#expertise">Expertise</a></li>
+            <li><a href="#milestones">Milestones</a></li>
+            <li><a href="#contact">Connect</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Use</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Stay Updated</h4>
+          <p>Subscribe for news and updates.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Email" required />
+            <button type="submit"><i class="fas fa-arrow-right"></i></button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Aurum Health. All rights reserved.</span>
+        <span class="footer-credit">Designed with <i class="fas fa-heart"></i> for impact</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
